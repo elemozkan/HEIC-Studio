@@ -2,8 +2,6 @@
 
 iPhone ve modern cihazlardan aktarılan `.HEIC` fotoğrafları, standart görselleri ve videoları Windows üzerinde hızlıca görüntülemek, yönetmek ve `.JPG` / `.PNG` formatına dönüştürmek için Python ile geliştirilmiş masaüstü uygulaması.
 
-> 💡 *(İsteğe bağlı: Uygulamanın ekran görüntüsünü alıp `screenshot.png` adıyla klasöre ekledikten sonra bu satırı `![HEIC Studio Arayüzü](screenshot.png)` olarak değiştirebilirsin.)*
-
 ## ✨ Özellikler
 
 - **Geniş Format Desteği:** `.heic`, `.jpg`, `.jpeg`, `.png`, `.webp` görselleri ile `.mp4`, `.hevc`, `.mov` videolarını tek arayüzde açar.
